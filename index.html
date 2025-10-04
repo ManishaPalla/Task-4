@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskSphere - ToDo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>📝 TaskSphere</h1>
+      <button id="themeToggle">🌙</button>
+    </header>
+
+    <section class="task-input">
+      <input type="text" id="taskTitle" placeholder="Task title..." />
+      <input type="text" id="taskDesc" placeholder="Description..." />
+      <input type="datetime-local" id="taskDate" />
+      <select id="taskPriority">
+        <option value="low">🟢 Low</option>
+        <option value="medium">🟠 Medium</option>
+        <option value="high">🔴 High</option>
+      </select>
+      <button onclick="addTask()">➕ Add</button>
+      <button onclick="startVoice()">🎤</button>
+    </section>
+
+    <section id="taskList" class="task-list"></section>
+
+    <footer>
+      <button onclick="exportTasks()">⬇ Export</button>
+      <input type="file" id="importFile" onchange="importTasks(event)" />
+      <div id="progress"></div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

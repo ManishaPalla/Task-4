@@ -1,0 +1,71 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #121212;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-input {
+  display: grid;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.task-input input,
+.task-input select,
+.task-input button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.task-list .task {
+  display: flex;
+  justify-content: space-between;
+  background: #1e1e1e;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.task.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 16px;
+}
+
+.low { border-left: 6px solid green; }
+.medium { border-left: 6px solid orange; }
+.high { border-left: 6px solid red; }
+
+.light {
+  background: #f4f4f4;
+  color: black;
+}
+
+footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
